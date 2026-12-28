@@ -1,0 +1,4 @@
+interface:
+  display_name: "工业交互展厅导演"
+  short_description: "从采购顾虑出发设计工业展项，制作可交互样片并核对设备和离线交付"
+  default_prompt: "用 $industrial-showroom 把项目资料转成客户能看懂的交互展厅，先找出最值得演示的动作。"
